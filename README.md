@@ -36,7 +36,8 @@ Python · pandas · matplotlib · Jupyter
 ```
 
 ### Status
-🚧 Em andamento: semana 1, exploração inicial dos dados.
+✅ Semana 1 concluída: exploração inicial e limpeza dos dados.
+✅ Week 1 done: initial data exploration and cleaning.
 
 ---
 

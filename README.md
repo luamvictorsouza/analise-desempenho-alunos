@@ -24,6 +24,12 @@ Análise da evolução física de alunos de treinamento personalizado: composiç
 | `dados/avaliacoes.csv` | Reavaliações a cada ~60 dias: peso, % de gordura, massa magra, cintura e flexões |
 | `dados/frequencia.csv` | Treinos previstos x realizados por mês |
 
+### Principais resultados
+- **Frequência importa, principalmente para a força:** a correlação entre presença e ganho de flexões é **+0,51**. Alunos com presença alta (92%) reduziram **3,8 p.p.** de gordura, contra **2,5 p.p.** dos de presença baixa (59%).
+- **Emagrecimento teve a maior redução de gordura** (**-4,0 p.p.** e **-7,0 kg** em média). Alunos de hipertrofia ganharam peso, mas também reduziram gordura, o que indica ganho de massa muscular.
+- **Cuidado com comparações diretas:** o plano de 3x/semana parece trazer menos resultado, mas concentra 9 dos 12 alunos de hipertrofia. O objetivo é uma variável de confusão.
+- **5 alunos têm presença abaixo de 58%**, e são os que têm mais risco de abandonar.
+
 ### Ferramentas
 Python · pandas · matplotlib · Jupyter
 
@@ -38,6 +44,8 @@ Python · pandas · matplotlib · Jupyter
 ### Status
 ✅ Semana 1 concluída: exploração inicial e limpeza dos dados.
 ✅ Week 1 done: initial data exploration and cleaning.
+✅ Semana 2 concluída: limpeza, evolução dos alunos e análise de frequência.
+✅ Week 2 done: cleaning, student progress and attendance analysis.
 
 ---
 
@@ -61,8 +69,17 @@ An analysis of how personal training students progress physically: body composit
 | `dados/avaliacoes.csv` | Reassessments every ~60 days: weight, body fat %, lean mass, waist and push-ups |
 | `dados/frequencia.csv` | Planned vs. completed sessions per month |
 
+### Key findings
+- **Attendance matters, especially for strength:** the correlation between attendance and push-up gains is **+0.51**. High-attendance students (92%) cut **3.8 pp** of body fat, vs. **2.5 pp** for low-attendance students (59%).
+- **Weight loss students had the largest body fat reduction** (**-4.0 pp** and **-7.0 kg** on average). Muscle-gain students gained weight but also cut body fat, pointing to muscle gain.
+- **Beware of direct comparisons:** the 3x/week plan seems to deliver fewer results, but it holds 9 of the 12 muscle-gain students. The goal is a confounding variable.
+- **5 students have attendance below 58%** and are the most at risk of dropping out.
+
 ### Tools
 Python · pandas · matplotlib · Jupyter
 
 ### Status
-🚧 In progress: week 1, initial data exploration.
+✅ Semana 1 concluída: exploração inicial e limpeza dos dados.
+✅ Week 1 done: initial data exploration and cleaning.
+✅ Semana 2 concluída: limpeza, evolução dos alunos e análise de frequência.
+✅ Week 2 done: cleaning, student progress and attendance analysis.
